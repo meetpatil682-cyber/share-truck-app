@@ -1,0 +1,6 @@
+{
+  "name": "Share Truck",
+  "description": "Move Freight Smarter. Not Harder. Next-generation AI-powered shared freight logistics platform for India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
